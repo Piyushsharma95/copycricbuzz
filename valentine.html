@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Sapna ❤️ - With Love from Piyush</title>
+    <meta name="description" content="A romantic Valentine's message for Sapna from Piyush">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="valentine.css">
+</head>
+<body>
+    <!-- Particle Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Opening Animation -->
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body"></div>
+                <div class="heart-seal">❤️</div>
+            </div>
+            <p class="tap-text">Click to open</p>
+        </div>
+
+        <!-- Message Content (Hidden Initially) -->
+        <div class="message-content" id="messageContent">
+            <!-- Header -->
+            <div class="header-section fade-in">
+                <h1 class="main-title">
+                    <span class="name-highlight">Sapna</span>
+                </h1>
+                <p class="subtitle">You mean the world to me</p>
+            </div>
+
+            <!-- Heart Animation Center -->
+            <div class="center-heart fade-in-delay-1">
+                <svg class="beating-heart" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50,90 C50,90 10,60 10,35 C10,20 20,10 30,10 C40,10 50,20 50,20 C50,20 60,10 70,10 C80,10 90,20 90,35 C90,60 50,90 50,90 Z" 
+                          fill="url(#heartGradient)" 
+                          stroke="#ff1744" 
+                          stroke-width="1"/>
+                    <defs>
+                        <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ff0844;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ff6b9d;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="couple-name">Piyuna</div>
+            </div>
+
+            <!-- Message Cards -->
+            <div class="message-cards">
+                <div class="card fade-in-delay-2">
+                    <h2>I'm Sorry...</h2>
+                    <p>I know I've hurt you, and I can't express how sorry I am. You are the most precious person in my life, and seeing you upset breaks my heart into pieces.</p>
+                </div>
+
+                <div class="card fade-in-delay-3">
+                    <h2>You Are My Everything</h2>
+                    <p>Every moment without your smile feels incomplete. Your laughter is my favorite sound, your happiness is my biggest wish, and your love is my greatest treasure.</p>
+                </div>
+
+                <div class="card fade-in-delay-4">
+                    <h2>Please Forgive Me</h2>
+                    <p>I promise to be better, to listen more, to care deeper, and to never take your love for granted. You deserve the world, and I want to be the one who gives it to you.</p>
+                </div>
+
+                <div class="card fade-in-delay-5">
+                    <h2>Forever Yours</h2>
+                    <p>This Valentine's Day and every day, I want you to know that my heart belongs only to you. You are my dream, my reality, and my forever.</p>
+                </div>
+            </div>
+
+            <!-- Love Note -->
+            <div class="love-note fade-in-delay-6">
+                <p class="handwriting">
+                    Sapna, you are the light that brightens my darkest days. 
+                    I'm nothing without you. Please give me another chance to make you smile again.
+                    I love you more than words can say.
+                </p>
+                <p class="signature">- Your Piyush ❤️</p>
+            </div>
+
+            <!-- Interactive Button -->
+            <div class="button-container fade-in-delay-7">
+                <button class="love-button" id="loveButton">
+                    <span class="button-text">Click if you forgive me</span>
+                    <span class="button-hearts">💕</span>
+                </button>
+            </div>
+
+            <!-- Fireworks Container (Hidden) -->
+            <div class="fireworks-container" id="fireworksContainer"></div>
+            
+            <!-- Success Message (Hidden) -->
+            <div class="success-message" id="successMessage">
+                <h2>Thank You! 💖</h2>
+                <p>You've made me the happiest person alive!</p>
+                <p class="celebrate-text">I promise to cherish you forever!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Rose Petals -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <script src="valentine.js"></script>
+</body>
+</html>
